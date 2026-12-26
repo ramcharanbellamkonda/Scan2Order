@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Scan2Order
 Flask + React (no build step) + SQLite. Students use `/`, the owner uses `/owner`.
 
@@ -41,3 +42,6 @@ Attach a persistent disk and point DB_PATH to it, otherwise orders are lost on r
 Demo Payment moves no money and anyone can press it. Set DEMO_PAYMENT=0 and collect cash or your own UPI at the counter.
 Real online payment needs a payment gateway with server-side verification.
 Back up the database file regularly.
+=======
+# Scan2Order
+>>>>>>> ae0c541877053c998841f05608d1582ec17195a6

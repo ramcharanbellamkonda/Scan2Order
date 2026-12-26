@@ -43,5 +43,4 @@ Demo Payment moves no money and anyone can press it. Set DEMO_PAYMENT=0 and coll
 Real online payment needs a payment gateway with server-side verification.
 Back up the database file regularly.
 =======
-# Scan2Order
->>>>>>> ae0c541877053c998841f05608d1582ec17195a6
+Back up the database file regularly.
